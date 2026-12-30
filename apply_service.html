@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <!-- Basic -->
+  <meta charset="utf-8"/>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+  <!-- Mobile Metas -->
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="csrf_token" value="zWVCmZPkfkEvn4aXZTed24dZcAyHa2odIpanMSBf"/>
+  <title>Bakre</title>
+
+  <!-- Load Bootstrap CSS Asynchronously -->
+  <link rel="preload" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <!-- Font Awesome 6 CDN -->
+  <script src="https://kit.fontawesome.com/ae477d503f.js" crossorigin="anonymous"></script>
+  <!-- Bootstrap Icons CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+  <!-- Owl Carousel CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@17.0.8/build/css/intlTelInput.css">
+  <!-- Custom CSS -->
+  <link href="css/main.css" rel="stylesheet"/>
+</head>
+
+<body>
+
+<!-- Main Navbar -->
+<div class="container">
+  <nav class="navbar navbar-expand-lg">
+    <div class="w-100 d-flex justify-content-between align-items-center">
+
+      <!-- Logo -->
+      <a class="navbar-brand" href="#"><img src="images/logo.png"></a>
+
+      <!-- Toggle button for small screens -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileNav"
+        aria-controls="mobileNav">
+        <i class="fas fa-bars"></i>
+      </button>
+
+      <!-- Desktop Navigation Links -->
+      <div class="collapse navbar-collapse justify-content-end">
+        <ul class="navbar-nav mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">الرئيسية</a></li>
+          <li class="nav-item"><a class="nav-link" href="about_us.html">نبذة عنا</a></li>
+          <li class="nav-item"><a class="nav-link" href="service.html">خدماتنا</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">تواصل معنا</a></li>
+          <li class="nav-item"><a class="nav-link" href="apply_service_en.html">English</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- Off-Canvas Sidebar for Mobile -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="mobileNav" aria-labelledby="mobileNavLabel">
+    <div class="offcanvas-header justify-content-end">
+      <!-- <h5 class="offcanvas-title" id="mobileNavLabel">القائمة</h5> -->
+      <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="index.html">الرئيسية</a></li>
+        <li class="nav-item"><a class="nav-link" href="about_us.html">نبذة عنا</a></li>
+        <li class="nav-item"><a class="nav-link" href="service.html">خدماتنا</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">تواصل معنا</a></li>
+        <li class="nav-item"><a class="nav-link" href="apply_service_en.html">English</a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- hero section -->
+<section class="sub_hero">
+  <div class="container">
+    <div  class="row title align-items-center">
+      <div class="col-lg-4 col-md-5">
+        <h6>احصل على استشارة قانونية قويه</h6>
+        <h2>تقديم علي خدمه</h2>
+      </div>
+      <div class="col-lg-8 col-md-7">
+        <p>
+          لوريم إيبسوم دولور سيت أميت كونسيكتيتور. كومودو بولفينار موليستيي بيلينتسكي أورنا ليبرو فيليت بورتا. فيليت بيلينتسكي هاك غرافيدا بيلينتسكي إيست سيمبر. دويس ليكتوس غرافيدا
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="apply_service">
+  <div class="container">
+    <form>
+        <div class="row">
+          <div class="col-md-7">
+              <div class="row">
+                  <div class="form-group col-md-6">
+                    <label for="firstName"><span>*</span>الاسم الأول </label>
+                    <input type="text" class="form-control" id="firstName" placeholder="ادخل الاسم الأول" required>
+                  </div>
+                  <div class="form-group col-md-6">
+                    <label for="lastName"><span>*</span>الاسم الأخير </label>
+                    <input type="text" class="form-control" id="lastName" placeholder="ادخل الاسم الأخير" required>
+                  </div>
+                  <div class="form-group col-md-6">
+                    <label for="email"><span>*</span>البريد الإلكتروني </label>
+                    <input type="email" class="form-control" id="email" placeholder="ادخل البريد الإلكتروني" required>
+                  </div>
+                  <div class="form-group col-md-6">
+                    <label for="phone"><span>*</span>رقم الجوال </label>
+                    <input type="tel" class="form-control" id="phone" placeholder="00 000 0000" required>
+                    <span id="phoneError" class="error-message"></span>
+                  </div>
+                  <div class="form-group col-md-12">
+                    <label for="subject">موضوع </label>
+                    <input type="text" class="form-control" id="subject" placeholder="اكتب موضوعك" >
+                  </div>
+                  <div class="form-group col-md-12">
+                    <label for="message">كيف يمكننا مساعدتك؟ </label>
+                    <textarea class="form-control" id="message" rows="4" placeholder="نص تلميحي" ></textarea>
+                  </div>
+              </div>
+          </div>
+          <div class="col-md-5">
+            <div class="row">
+                <div class="form-group col-md-12">
+                  <label for="card"><span>*</span>البطاقة </label>
+                  <div class="custom-file-upload">
+                    <input type="file" id="card" name="card" required>
+                    <span id="fileName1">قم برفع أي أوراق أخرى</span>
+                  </div>
+                </div>
+                <div class="form-group col-md-12">
+                  <label for="papers"><span>*</span>اوراق اخري</label>
+                  <div class="custom-file-upload">
+                    <input type="file" id="papers" name="papers" multiple required>
+                    <span id="fileName2">قم برفع أي أوراق أخرى</span>
+                  </div>
+                </div>
+            </div>
+          </div>
+          <div class="form-group col-md-6">
+            <button type="submit" class="btn">إرسال الآن</button>
+          </div>
+        </div>
+      </form>
+  </div>
+</section>
+
+<footer>
+  <img src="images/balance.png" class="balance">
+  <div class="container">
+    <div class="logo">
+      <img src="images/fotter_logo.png">
+      <hr>
+    </div>
+    <div class="row">
+      <div class="col-md-5">
+        <h4>لماذا تختار منصة بكر</h4>
+        <p>
+          نؤمن بأن الشفافية والمهنية هما أساس الثقة بيننا وبين عملائنا وتقديم أفضل ما لدينا من خبرات لضمان تحقيق أعلى مستويات من الرضا والنجاح.
+        </p>
+        <div class="social-links">
+          <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <h4>الأقسام</h4>
+        <ul class="footer-links">
+          <li><a href="#">نبذة عنا</a></li>
+          <li><a href="#">خدماتنا</a></li>
+          <li><a href="#">بعض الحالات</a></li>
+          <li><a href="#">آراء عملائنا</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <h4>تواصل معنا الآن</h4>
+        <ul class="contact-info">
+          <li><img src="images/Call.svg">(217) 555-0113</li>
+          <li><img src="images/Location.svg">1901 Thornridge Cir. Shiloh, Hawaii 81063</li>
+          <li><img src="images/Message.svg">felicia.reid@example.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <hr>
+      <div class="d-flex align-items-center justify-content-center py-3">
+        <h6>تطوير بواسطة</h6>
+        <img src="images/tqnia_logo.png">
+        <h6>، كل الحقوق محفوظة</h6>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<!-- Bootstrap 5 JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Owl Carousel JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/intl-tel-input@17.0.8/build/js/intlTelInput.js"></script>
+<!-- Custom Script -->
+<script src="js/script.js"></script>
+<script>
+  // وظيفة نسخ النص إلى الحافظة
+  function copyText(elementId) {
+    var text = document.getElementById(elementId).textContent || document.getElementById(elementId).innerText;
+    
+    navigator.clipboard.writeText(text).then(function() {
+      // عند النسخ بنجاح
+      var infoMessage = document.getElementById("infoMessage");
+      infoMessage.textContent = 'تم نسخ النص: ' + text;
+      infoMessage.style.color = 'green'; // تغيير اللون إلى الأخضر عند النجاح
+      infoMessage.style.display = 'block'; // عرض الرسالة
+
+      // إخفاء الرسالة بعد 3 ثواني
+      setTimeout(function() {
+        infoMessage.style.display = 'none';
+      }, 3000); // إخفاء الرسالة بعد 3 ثواني
+    }).catch(function(err) {
+      // عند حدوث خطأ أثناء النسخ
+      var infoMessage = document.getElementById("infoMessage");
+      infoMessage.textContent = 'حدث خطأ أثناء النسخ: ' + err;
+      infoMessage.style.color = 'red'; // تغيير اللون إلى الأحمر عند حدوث خطأ
+      infoMessage.style.display = 'block'; // عرض الرسالة
+
+      // إخفاء الرسالة بعد 3 ثواني
+      setTimeout(function() {
+        infoMessage.style.display = 'none';
+      }, 2000); // إخفاء الرسالة بعد 3 ثواني
+    });
+  }
+</script>
+
+</body>
+</html>
